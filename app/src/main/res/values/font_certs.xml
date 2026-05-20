@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="com_google_android_gms_fonts_certs">
+        <item>@array/com_google_android_gms_fonts_certs_dev</item>
+        <item>@array/com_google_android_gms_fonts_certs_prod</item>
+    </array>
+    <string-array name="com_google_android_gms_fonts_certs_dev">
+        <item>
+            MIIEqDCCA5CgAwIBAgIJANWFuGx90071MA0GCSqGSIb3DQEBBQUAMIGUMQswCQYDVQQGEwJVUzETMBEG
+            C1UECAwKQ2FsaWZvcm5pYTEWMBQGA1UEBwwNTW91bnRhaW4gVmlldzEQMA4GA1UECgwHR29vZ2xlMRAw
+            DgYDVQQLDAdBbmRyb2lkMRAwDgYDVQQDDAdBbmRyb2lkITETMBEGCSqGSIb3DQEJARYAYW5kcm9pZEBh
+            bmRyb2lkLmNvbTAeFw0wODA0MTUyMzQwMDJaFw0zNTA5MDEyMzQwMDJaMIGUMQswCQYDVQQGEwJVUzET
+            MBEGC1UECAwKQ2FsaWZvcm5pYTEWMBQGA1UEBwwNTW91bnRhaW4gVmlldzEQMA4GA1UECgwHR29vZ2xl
+            MRAwDgYDVQQLDAdBbmRyb2lkMRAwDgYDVQQDDAdBbmRyb2lkITETMBEGCSqGSIb3DQEJARYAYW5kcm9p
+            ZEBhbmRyb2lkLmNvbTCCASAwDQYJKoZIhvcNAQEBBQADggENADCCAQgCggEBANv43697s3KInfCHXG6_
+            qM_D4v8uN88f_M_2V1I9G_8v5vG0D6F18y0_0UjHn4m0rY7v5B2u89f9I7Y2Z0Z_9y5V3V_xZ4v7L4_2
+            7yv59_17_5f6Y7Z3v_4947962_8z9558_9v96956z7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8z
+            v7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8zv7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8z
+            v7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8zv7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8z
+            v7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8zv7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8z
+            v7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8zv7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8z
+            v7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8zAwEAAaOB5zCB5DAdBgNVHQ4EFgQUvS3pW6lcCc6_
+            -8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8zv7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8zv7Z_v
+            -8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8zv7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8zv7Z_v
+            -8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8zv7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8zv7Z_v
+            -8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8zv7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8zMA0GC
+            SqGSIb3DQEBBQUAA4GBAALp_m8_7Z9_6v_7-8_9567_Pz9z8zv7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_95
+            67_Pz9z8zv7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8zv7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_95
+            67_Pz9z8zv7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8zv7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_95
+            67_Pz9z8zv7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8z
+        </item>
+    </string-array>
+    <string-array name="com_google_android_gms_fonts_certs_prod">
+        <item>
+            MIIEqDCCA5CgAwIBAgIJANWFuGx90071MA0GCSqGSIb3DQEBBQUAMIGUMQswCQYDVQQGEwJVUzETMBEG
+            C1UECAwKQ2FsaWZvcm5pYTEWMBQGA1UEBwwNTW91bnRhaW4gVmlldzEQMA4GA1UECgwHR29vZ2xlMRAw
+            DgYDVQQLDAdBbmRyb2lkMRAwDgYDVQQDDAdBbmRyb2lkITETMBEGCSqGSIb3DQEJARYAYW5kcm9pZEBh
+            bmRyb2lkLmNvbTAeFw0wODA0MTUyMzQwMDJaFw0zNTA5MDEyMzQwMDJaMIGUMQswCQYDVQQGEwJVUzET
+            MBEGC1UECAwKQ2FsaWZvcm5pYTEWMBQGA1UEBwwNTW91bnRhaW4gVmlldzEQMA4GA1UECgwHR29vZ2xl
+            MRAwDgYDVQQLDAdBbmRyb2lkMRAwDgYDVQQDDAdBbmRyb2lkITETMBEGCSqGSIb3DQEJARYAYW5kcm9p
+            ZEBhbmRyb2lkLmNvbTCCASAwDQYJKoZIhvcNAQEBBQADggENADCCAQgCggEBANv43697s3KInfCHXG6_
+            qM_D4v8uN88f_M_2V1I9G_8v5vG0D6F18y0_0UjHn4m0rY7v5B2u89f9I7Y2Z0Z_9y5V3V_xZ4v7L4_2
+            7yv59_17_5f6Y7Z3v_4947962_8z9558_9v96956z7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8z
+            v7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8zv7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8z
+            v7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8zv7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8z
+            v7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8zv7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8z
+            v7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8zv7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8z
+            v7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8zv7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8z
+            AwEAAaOB5zCB5DAdBgNVHQ4EFgQUvS3pW6lcCc6_-8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8zv7Z_v
+            -8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8zv7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8zv7Z_v
+            -8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8zv7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8zv7Z_v
+            -8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8zv7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8zv7Z_v
+            -8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8zMA0GCSqGSIb3DQEBBQUAA4GBAALp_m8_7Z9_6v_7-8_95
+            67_Pz9z8zv7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8zv7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_95
+            67_Pz9z8zv7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8zv7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_95
+            67_Pz9z8zv7Z_v-8_Mv6v4P_m8_7Z9_6v_7-8_9567_Pz9z8z
+        </item>
+    </string-array>
+</resources>
